@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Viore Tricologia | Clínica de Tricologia em MG</title>
+<meta name="description" content="Clínica de Tricologia em Contagem, Divinópolis e Belo Horizonte | MG. Um novo conceito em saúde capilar.">
+<meta property="og:title" content="Viore Tricologia | Clínica de Tricologia em MG">
+<meta property="og:description" content="Clínica de Tricologia em Contagem, Divinópolis e Belo Horizonte | MG. Um novo conceito em saúde capilar.">
+
+<meta name="theme-color" content="#FAF6F1">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#FAF6F1; --bg2:#F6ECE3; --card:#FFFFFF; --fg:#3A3D41; --muted:#8A857F; --line:#EADFD2; --line-hover:#D9C6A8;
+    --gold:#B18F57; --gold-1:#E6D2A4; --gold-2:#B99A64; --gold-soft:#F6EEE2;
+    --wa:#1FAF54; --wa-dark:#178C43;
+    --display:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+    --body:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono:"DM Mono", ui-monospace, Menlo, monospace;
+    color-scheme: light;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:linear-gradient(160deg,var(--bg) 0%,var(--bg) 55%,var(--bg2) 100%) fixed var(--bg); color:var(--fg); font-family:var(--body); -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:480px; min-height:100vh; margin:0 auto; display:flex; flex-direction:column;
+    padding:calc(44px + env(safe-area-inset-top,0px)) 16px calc(28px + env(safe-area-inset-bottom,0px)); }
+
+  header { display:flex; flex-direction:column; align-items:center; text-align:center; }
+  .ring { display:inline-flex; padding:3px; border-radius:50%; background:linear-gradient(45deg,var(--gold-1),var(--gold) 55%,var(--gold-2)); }
+  .ring .gap { display:block; padding:4px; border-radius:50%; background:var(--bg); }
+  .avatar { display:block; width:112px; height:112px; border-radius:50%; object-fit:cover; }
+  .mono { display:flex; align-items:center; justify-content:center; background:var(--gold-soft); color:var(--gold); font-family:var(--display); font-size:64px; font-weight:500; line-height:1; }
+  .logo { margin-top:18px; font-family:var(--mono); font-size:11px; letter-spacing:.32em; text-transform:uppercase; color:var(--gold); }
+  h1 { margin-top:6px; font-family:var(--display); font-weight:500; font-size:38px; line-height:1.05; letter-spacing:.01em; }
+  .role { margin-top:8px; font-size:14px; color:var(--muted); line-height:1.5; max-width:34ch; }
+  .role b { color:var(--fg); font-weight:600; }
+
+  nav { margin-top:32px; display:flex; flex-direction:column; gap:14px; }
+  .section { margin-top:6px; font-family:var(--mono); font-size:11px; letter-spacing:.24em; text-transform:uppercase; color:var(--muted); text-align:center; }
+  .banner { position:relative; isolation:isolate; overflow:hidden; display:block; height:150px;
+    border-radius:20px; border:1px solid var(--line); background:var(--card); color:var(--fg); text-decoration:none;
+    box-shadow:0 1px 2px rgba(58,47,42,.04), 0 8px 24px -12px rgba(58,47,42,.18);
+    transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+  .banner:hover { transform:translateY(-3px); border-color:var(--line-hover); box-shadow:0 1px 2px rgba(58,47,42,.05), 0 14px 30px -14px rgba(58,47,42,.28); }
+  .banner:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+  .media { position:absolute; inset:0; z-index:-1; background:radial-gradient(circle at 88% 50%, var(--gold-soft), transparent 62%), var(--card); }
+  .media svg, .media img { transition:transform .5s ease; }
+  .banner:hover .media svg, .banner:hover .media img { transform:scale(1.06); }
+  .art { position:absolute; right:-14px; top:50%; width:132px; height:132px; margin-top:-66px; color:var(--gold); opacity:.85; rotate:8deg; }
+  .content { height:100%; width:68%; padding:18px 20px; display:flex; flex-direction:column; justify-content:space-between; }
+  .eyebrow { display:flex; align-items:center; gap:8px; font-family:var(--mono); font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--gold); }
+  .eyebrow::before { content:""; width:6px; height:6px; border-radius:50%; background:currentColor; }
+  .title { font-family:var(--display); font-weight:600; font-size:28px; line-height:1.02; }
+  .cta { align-self:flex-start; display:inline-flex; align-items:center; gap:7px; padding:9px 14px; border-radius:999px;
+    font-size:13px; font-weight:600; white-space:nowrap; background:var(--wa); color:#fff; transition:background .25s ease; }
+  .banner:hover .cta { background:var(--wa-dark); }
+  .cta .wa-ico { width:15px; height:15px; }
+
+  .destaque { height:180px; border-color:var(--gold-1); }
+  .destaque .media img { position:absolute; top:0; right:0; width:56%; height:100%; object-fit:cover; object-position:center 22%; }
+  .destaque .media::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,var(--card) 44%,rgba(255,255,255,.6) 62%,rgba(255,255,255,0) 86%); }
+  .destaque .content { width:64%; }
+
+  footer { margin-top:auto; padding-top:40px; text-align:center; font-size:12px; line-height:1.8; }
+  footer a { color:var(--muted); text-decoration:none; border-bottom:1px solid var(--line); }
+  footer a:hover { color:var(--fg); }
+  footer .reg { color:var(--muted); opacity:.75; }
+  @media (prefers-reduced-motion: reduce) {
+    .banner, .media svg, .media img { transition:none; }
+    .banner:hover, .banner:hover .media svg, .banner:hover .media img { transform:none; }
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="ring"><span class="gap"><span class="avatar mono" role="img" aria-label="Viore">V</span></span></span>
+      
+      <h1>Viore Tricologia</h1>
+      <p class="role">Clínica de Tricologia em Contagem, Divinópolis e Belo Horizonte | MG<br><b>Um novo conceito em saúde capilar</b></p>
+    </header>
+
+    <nav aria-label="Links">
+      <p class="section">Agende pelo WhatsApp</p>
+        <a class="banner" href="https://api.whatsapp.com/send?phone=553182349191&text=Ol%C3%A1,%20vim%20do%20link%20na%20bio%20e%20gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20consulta%20com%20os%20profissionais%20da%20Viore.%20Unidade%20Savassi." target="_blank" rel="noopener noreferrer" data-link="savassi">
+          <div class="media" aria-hidden="true"><svg class="art" viewBox="0 0 24 24"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
+          <div class="content">
+            <span class="eyebrow">Unidade</span>
+            <span class="title">Savassi<br>Belo Horizonte</span>
+            <span class="cta"><svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.2-4.24 9.43-9.45 9.43m8.04-17.47A11.3 11.3 0 0 0 12.05.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.96 1.52 5.68L.58 23.3l5.7-1.5a11.33 11.33 0 0 0 5.77 1.47c6.26 0 11.36-5.1 11.37-11.36 0-3.04-1.18-5.89-3.33-8.04"/></svg>Agendar avaliação</span>
+          </div>
+        </a>
+        <a class="banner" href="https://api.whatsapp.com/send?phone=553182894186&text=Ol%C3%A1,%20vim%20do%20link%20na%20bio%20e%20gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20consulta%20com%20os%20profissionais%20da%20Viore.%20Unidade%20Eldorado." target="_blank" rel="noopener noreferrer" data-link="eldorado">
+          <div class="media" aria-hidden="true"><svg class="art" viewBox="0 0 24 24"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
+          <div class="content">
+            <span class="eyebrow">Unidade</span>
+            <span class="title">Eldorado<br>Contagem</span>
+            <span class="cta"><svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.2-4.24 9.43-9.45 9.43m8.04-17.47A11.3 11.3 0 0 0 12.05.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.96 1.52 5.68L.58 23.3l5.7-1.5a11.33 11.33 0 0 0 5.77 1.47c6.26 0 11.36-5.1 11.37-11.36 0-3.04-1.18-5.89-3.33-8.04"/></svg>Agendar avaliação</span>
+          </div>
+        </a>
+        <a class="banner" href="https://api.whatsapp.com/send?phone=553182349191&text=Ol%C3%A1,%20vim%20do%20link%20na%20bio%20e%20gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20consulta%20com%20os%20profissionais%20da%20Viore.%20Unidade%20Divin%C3%B3polis." target="_blank" rel="noopener noreferrer" data-link="divinopolis">
+          <div class="media" aria-hidden="true"><svg class="art" viewBox="0 0 24 24"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
+          <div class="content">
+            <span class="eyebrow">Unidade</span>
+            <span class="title">Divinópolis<br>Centro</span>
+            <span class="cta"><svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.2-4.24 9.43-9.45 9.43m8.04-17.47A11.3 11.3 0 0 0 12.05.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.96 1.52 5.68L.58 23.3l5.7-1.5a11.33 11.33 0 0 0 5.77 1.47c6.26 0 11.36-5.1 11.37-11.36 0-3.04-1.18-5.89-3.33-8.04"/></svg>Agendar avaliação</span>
+          </div>
+        </a>
+    </nav>
+
+    <footer>
+      <span class="reg">Viore Tricologia</span>
+    </footer>
+  </main>
+
+  <script>
+  /* Pixel da Meta: PageView + Contact em cada clique, com a unidade */
+  (function(){
+    var PIXEL="1277203023450412";
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    try{ fbq('init',PIXEL); fbq('track','PageView'); }catch(e){}
+    document.querySelectorAll('[data-link]').forEach(function(a){
+      a.addEventListener('click',function(){ try{ fbq('track','Contact',{origem:'bio',pagina:'viore',link:a.dataset.link}); }catch(e){} });
+    });
+  })();
+  </script>
+</body>
+</html>
